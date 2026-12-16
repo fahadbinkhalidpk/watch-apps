@@ -1,3 +1,70 @@
 {
-  "apps": []
+  "apps": [
+    {
+      "package": "app.appexplorer",
+      "name": "App Explorer",
+      "summary": "Every app on the watch, privacy, power mode and this store.",
+      "versionCode": 1,
+      "versionName": "1.0",
+      "size": 7389302,
+      "sha256": "b611642db5f33ca228521f080c7cef9b137e31b26dc801fab6ca57ecc7af86c6",
+      "signer": "56da4fc1db0fde5d62e500bd28c24c26360b7f684945352cfbb3a499e5c1142c",
+      "url": "https://github.com/fahadbinkhalidpk/watch-apps/releases/download/app.appexplorer-1/app.appexplorer-1.apk"
+    },
+    {
+      "package": "app.salahface",
+      "name": "Salah Clock",
+      "summary": "Prayer times for the Hybrid Salah Clock face, plus the smart Fajr alarm.",
+      "versionCode": 2,
+      "versionName": "1.1",
+      "size": 2816368,
+      "sha256": "1e32043d9f23bb85ccbf27bb2dbd032d45a11138790507cc3e23fbd7bf1ecea9",
+      "signer": "56da4fc1db0fde5d62e500bd28c24c26360b7f684945352cfbb3a499e5c1142c",
+      "url": "https://github.com/fahadbinkhalidpk/watch-apps/releases/download/app.salahface-2/app.salahface-2.apk"
+    },
+    {
+      "package": "app.salahface.watchface",
+      "name": "Hybrid Salah Clock face",
+      "summary": "The watch face. Needs Salah Clock.",
+      "versionCode": 1,
+      "versionName": "1.0",
+      "size": 282003,
+      "sha256": "b7d271a2111a323d188b7e99468a1e74f6b8a54f7cd0ee6224c76ee451e79202",
+      "signer": "56da4fc1db0fde5d62e500bd28c24c26360b7f684945352cfbb3a499e5c1142c",
+      "url": "https://github.com/fahadbinkhalidpk/watch-apps/releases/download/app.salahface.watchface-1/app.salahface.watchface-1.apk"
+    },
+    {
+      "package": "app.kilat",
+      "name": "Kilat",
+      "summary": "Timed Malay word game with your HearHowToSay words.",
+      "versionCode": 2,
+      "versionName": "1.0.1",
+      "size": 18000896,
+      "sha256": "bae376cdc48fd112dad6195e40076f7a507c00375036cf86530b551a724308ef",
+      "signer": "56da4fc1db0fde5d62e500bd28c24c26360b7f684945352cfbb3a499e5c1142c",
+      "url": "https://github.com/fahadbinkhalidpk/watch-apps/releases/download/app.kilat-2/app.kilat-2.apk"
+    },
+    {
+      "package": "app.putar",
+      "name": "Putar",
+      "summary": "Fidget toys for the bezel and screen.",
+      "versionCode": 1,
+      "versionName": "1.0",
+      "size": 3438305,
+      "sha256": "f0088b551273c05b3023880ca9b0e04e16340179a6d884bfa8a42487a050c53a",
+      "signer": "56da4fc1db0fde5d62e500bd28c24c26360b7f684945352cfbb3a499e5c1142c",
+      "url": "https://github.com/fahadbinkhalidpk/watch-apps/releases/download/app.putar-1/app.putar-1.apk"
+    },
+    {
+      "package": "app.marblemazering",
+      "name": "Marble Maze Ring",
+      "summary": "Tilt the watch to roll the marble out of the maze.",
+      "versionCode": 2,
+      "versionName": "1.0.1",
+      "size": 16421433,
+      "sha256": "803556475b1c98675f3c51e2a8ba0010fd15f9d648efe3970e38f838abe66166",
+      "signer": "56da4fc1db0fde5d62e500bd28c24c26360b7f684945352cfbb3a499e5c1142c",
+      "url": "https://github.com/fahadbinkhalidpk/watch-apps/releases/download/app.marblemazering-2/app.marblemazering-2.apk"
+    }
+  ]
 }
