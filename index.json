@@ -4,12 +4,12 @@
       "package": "app.appexplorer",
       "name": "App Explorer",
       "summary": "Every app on the watch, privacy, power mode and this store.",
-      "versionCode": 1,
-      "versionName": "1.0",
-      "size": 7389302,
-      "sha256": "b611642db5f33ca228521f080c7cef9b137e31b26dc801fab6ca57ecc7af86c6",
+      "versionCode": 2,
+      "versionName": "1.0.1",
+      "size": 7389294,
+      "sha256": "36f5a17e8d6f90896f03cbe86ad4b5d0c068eaeb97154cf6d32d579432598820",
       "signer": "56da4fc1db0fde5d62e500bd28c24c26360b7f684945352cfbb3a499e5c1142c",
-      "url": "https://github.com/fahadbinkhalidpk/watch-apps/releases/download/app.appexplorer-1/app.appexplorer-1.apk"
+      "url": "https://github.com/fahadbinkhalidpk/watch-apps/releases/download/app.appexplorer-2/app.appexplorer-2.apk"
     },
     {
       "package": "app.salahface",
